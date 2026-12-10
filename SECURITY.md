@@ -1,0 +1,1 @@
+Public documentation and synthetic evidence only. Never post credentials, customer data or confidential content in issues. Do not disclose vulnerabilities publicly.
