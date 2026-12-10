@@ -1,0 +1,24 @@
+{
+    "version":  "0.2.0-preview",
+    "unit_tests_passed":  15,
+    "fixture":  "synthetic procedural motion",
+    "width":  540,
+    "height":  960,
+    "fps":  30,
+    "duration_seconds":  3,
+    "decoded_frame_count":  90,
+    "distinct_source_frames":  87,
+    "codec":  "h264",
+    "decode_check":  "PASS",
+    "audio":  false,
+    "models_called":  false,
+    "visual_sample_count":  15,
+    "visual_unique_samples":  15,
+    "visual_flags":  [
+
+                     ],
+    "visual_approved":  false,
+    "integrity_match":  true,
+    "release_download_hash_verified":  true,
+    "commercial_ready":  false
+}

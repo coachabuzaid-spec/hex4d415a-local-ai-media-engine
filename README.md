@@ -1,33 +1,31 @@
 # HEX4D415A | Local AI Media Engine
 
-**Private evaluation preview — v0.1.0-preview**
+**Private evaluation preview — v0.2.0-preview**
 
-Offline editorial motion and timeline primitives for structured local media workflows.
+Offline editorial motion, timeline primitives and bounded procedural video rendering.
 
 | Product information | Status |
 | --- | --- |
 | Availability | Not available for purchase |
 | Planned pricing | USD 249 / workstation / specified major version |
 | Proprietary integration | Private |
-| Preview runtime | Python 3.12; no third-party runtime packages |
-| Evidence | Eleven local integration tests; synthetic SVG demonstration |
+| Runtime | Python 3.12; optional separately installed Pillow and FFmpeg/FFprobe |
+| Evidence | 15 local tests and actual procedural H.264 video |
 
 ## Verified preview capabilities
 
-- Timeline segmentation from supplied word timestamps, with overlap and group validation.
-- Cubic motion, easing and projected rotating geometry.
-- Escaped text and constrained colors in generated SVG frame sources.
-- Declared storyboard metadata checks.
+- Timeline segmentation from supplied word timestamps, overlap and group validation.
+- Cubic motion, easing, projected rotating geometry and SVG source generation.
+- Procedural raster rendering and H.264 encoding, with decoded frame count and metadata checks.
+- Cross-product local QA: Visual Quality Inspector sampled the encoded video; Orchestrator checked its SHA-256 integrity.
 
-## Demonstration
+## Synthetic demonstration
 
-Five distinct SVG frame sources were generated offline using synthetic inputs. No model was called and no video was encoded. The word timestamps are synthetic; they are not an ASR accuracy test. Human visual and alignment review remain required.
+[Original SVG demo](demo/frame-02.svg) | [Initial SVG results](demo-results.json) | [Latest video qualification](video-qualification.json)
 
-![Synthetic midpoint frame](demo/frame-02.svg)
+The latest private preview encoded a three-second, 540x960, 30 fps silent H.264 MP4. All 90 frames were decoded successfully. Fifteen sampled frames were distinct and had no heuristic flags; this is not human visual approval. The release MP4 was downloaded again and its hash matched.
 
-[Frame 1](demo/frame-00.svg) | [Frame 2](demo/frame-01.svg) | [Frame 3](demo/frame-02.svg) | [Frame 4](demo/frame-03.svg) | [Frame 5](demo/frame-04.svg)
-
-[Machine-readable demo results](demo-results.json)
+No generative model, real content or speech was used. The procedural output is a moving geometric demonstration, not a finished marketing video.
 
 ## Open-source foundations
 
@@ -36,6 +34,4 @@ Five distinct SVG frame sources were generated offline using synthetic inputs. N
 
 ## Before commercial availability
 
-Actual raster rendering, video/audio encoding, AI model and GPU integration, model licensing, playback QA, installers, independent security review, final support and commercial terms, and verified payment/delivery remain pending. This is not a full video generator. No proprietary source, private assets, model weights, credentials or customer data are published here.
-
-The displayed price is planned, not a checkout offer. Public issues are for non-confidential product questions only.
+AI model and audio integration, richer layouts, device playback validation, independent security review, codec/dependency licensing review, final commercial terms, installer and verified payment/delivery remain pending. No third-party binaries, fonts, weights, private assets or proprietary implementation are distributed here. The price is planned, not a checkout offer.
