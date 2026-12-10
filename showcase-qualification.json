@@ -1,0 +1,25 @@
+{
+    "version":  "0.3.0-preview",
+    "fixture":  "original procedural product showcase",
+    "unit_tests_passed":  19,
+    "scenes":  4,
+    "width":  720,
+    "height":  1280,
+    "fps":  30,
+    "duration_seconds":  12,
+    "decoded_frames":  360,
+    "video_codec":  "h264",
+    "audio_codec":  "aac",
+    "audio_source":  "original procedural bed and four distinct scene cues",
+    "speech":  false,
+    "models_called":  false,
+    "decode_check":  "PASS",
+    "visual_samples":  15,
+    "visual_flags":  [
+
+                     ],
+    "visual_approved":  false,
+    "integrity_match":  true,
+    "release_download_hash_verified":  true,
+    "commercial_ready":  false
+}

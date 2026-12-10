@@ -1,6 +1,6 @@
 # HEX4D415A | Local AI Media Engine
 
-**Private evaluation preview — v0.2.0-preview**
+**Private evaluation preview — v0.3.0-preview**
 
 Offline editorial motion, timeline primitives and bounded procedural video rendering.
 
@@ -10,7 +10,7 @@ Offline editorial motion, timeline primitives and bounded procedural video rende
 | Planned pricing | USD 249 / workstation / specified major version |
 | Proprietary integration | Private |
 | Runtime | Python 3.12; optional separately installed Pillow and FFmpeg/FFprobe |
-| Evidence | 15 local tests and actual procedural H.264 video |
+| Evidence | 19 local tests and four-scene procedural H.264/AAC showcase |
 
 ## Verified preview capabilities
 
@@ -35,3 +35,9 @@ No generative model, real content or speech was used. The procedural output is a
 ## Before commercial availability
 
 AI model and audio integration, richer layouts, device playback validation, independent security review, codec/dependency licensing review, final commercial terms, installer and verified payment/delivery remain pending. No third-party binaries, fonts, weights, private assets or proprietary implementation are distributed here. The price is planned, not a checkout offer.
+## v0.3 editorial showcase
+Four distinct scenes, layered typography, animated timeline and curves, original procedural audio bed and synchronized sound cues. Twelve seconds at 720x1280, 30 fps, H.264/AAC; full decode of 360 frames passed. The graphical panels are illustrative editorial elements, not a live application interface. No speech or generative AI model was used. The private evaluation renderer is a fixed template and requires separately installed tools and caller-supplied licensed fonts. Human artistic review remains required.
+
+![Four-scene preview](demo/showcase-contact-sheet.png)
+
+[Measured showcase results](showcase-qualification.json)
