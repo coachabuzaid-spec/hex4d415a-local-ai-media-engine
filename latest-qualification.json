@@ -1,0 +1,8 @@
+{
+    "version":  "v0.4.1-preview",
+    "local_tests_passed":  25,
+    "private_release_verified":  true,
+    "release_assets_digest_verified":  1,
+    "scope":  "Corrected version-file consistency across renderer entry points, with a new regression test. Rendering behavior unchanged; the previous configurable showcase remains the visual demonstration.",
+    "commercial_ready":  false
+}

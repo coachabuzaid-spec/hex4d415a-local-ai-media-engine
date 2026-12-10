@@ -1,6 +1,6 @@
 # HEX4D415A | Local AI Media Engine
 
-**Private evaluation preview — v0.4.0-preview**
+**Private evaluation preview - v0.4.1-preview**
 
 Offline editorial motion, timeline primitives and bounded procedural video rendering.
 
@@ -10,7 +10,7 @@ Offline editorial motion, timeline primitives and bounded procedural video rende
 | Planned pricing | USD 249 / workstation / specified major version |
 | Proprietary integration | Private |
 | Runtime | Python 3.12; optional separately installed Pillow and FFmpeg/FFprobe |
-| Evidence | 24 local tests and configurable editorial H.264/AAC showcase |
+| Evidence | 25 local tests; latest qualification evidence |
 
 ## Verified preview capabilities
 
@@ -48,3 +48,9 @@ Six selectable layout types and a bounded JSON plan with editable headings, orde
 ![Second editorial preview](demo/production-contact-sheet.png)
 
 [Measured configurable render results](configurable-qualification.json)
+
+## Latest qualification: v0.4.1-preview
+
+Corrected version-file consistency across renderer entry points, with a new regression test. Rendering behavior unchanged; the previous configurable showcase remains the visual demonstration.
+
+[Qualification summary](latest-qualification.json). Private release verified; not available for purchase.
